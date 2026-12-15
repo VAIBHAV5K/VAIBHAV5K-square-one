@@ -1,6 +1,7 @@
 # Square One
 
 Name: Vaibhav Kachhara
+
 Roll number: 260102099
 
 ## Approach
