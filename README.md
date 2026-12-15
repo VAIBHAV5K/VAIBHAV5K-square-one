@@ -8,6 +8,7 @@ Roll number: 260102099
 Cleaned the data (spellings, impossible ratings, repeated games), then built features from the moves: game habits, openings, material and hung pieces from replaying the board, a text model on the move sequence, and similar-position games. Trained LightGBM with 5-fold cross-validation.
 
 CV MAE: 160.7
+
 Leaderboard MAE: 156.22
 
 ## How to run
